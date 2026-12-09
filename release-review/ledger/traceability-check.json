@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-12-09T00:47:52.791Z",
+  "candidate": {
+    "id": 3,
+    "发布说明": "【按入口取证复核候选】比对报告入口 /compare_report（构建 build-613ba5420090）布局采样发布复核：1280×800 生产浏览器，数据延迟800ms入屏/主动开登记窗/关窗后收刷新 三操作各5轮共15轮全部合格；偏移条目88条均连真实节点与操作时间，零偏移7轮留档；完整重放 QUALIFIED-APPROVE，缺段重放 INCOMPLETE-HOLD。",
+    "审核人员": "甲（原审批单 APV-JIA-20261208-01，待签）；乙（持一次性替代签发授权 AUTH-YI-20261208-01）",
+    "回退版本": "V1.0",
+    "登记编号": "RELE-FOR-20261209-01",
+    "负责人": "甲",
+    "生效版本": "build-613ba5420090",
+    "附注": "入口=compare_report；构建=build-613ba5420090；基线旧样本=LEGACY-BASELINE-000(偏移0.02328,来源页脚/表头,仅归旧样本)；乙矩阵=15/15合格(evidence/matrix-summary.json)；甲漏段=SEG-JIA-NAV-01(补证 SUP-JIA-SEG-JIA-NAV-01)；乙授权=AUTH-YI-20261208-01(一次性)；决策=乙独立签发，甲原单转补证。",
+    "status": "已发布",
+    "pending": true,
+    "abnormal": false
+  },
+  "listPageTrace": {
+    "candidateIdVisible": true,
+    "jiaAsOwner": true,
+    "yiAuthorizationRef": true,
+    "gapRef": true,
+    "statusPublished": true
+  },
+  "auditFilterJiaVisible": true,
+  "auditFilterYiVisible": true,
+  "auditRecords": [
+    {
+      "id": 4,
+      "登记编号": "AUDI-FOR-20261209-01",
+      "操作用户": "甲",
+      "status": "草稿"
+    },
+    {
+      "id": 5,
+      "登记编号": "AUDI-FOR-20261209-02",
+      "操作用户": "乙",
+      "status": "草稿"
+    },
+    {
+      "id": 6,
+      "登记编号": "AUDI-FOR-20261209-03",
+      "操作用户": "发布复核负责人",
+      "status": "草稿"
+    }
+  ],
+  "evidenceAnchors": {
+    "runs": 17,
+    "matrixQualified": true,
+    "samplesLines": 96,
+    "nodeRegistryNodes": 30
+  },
+  "pageErrors": []
+}

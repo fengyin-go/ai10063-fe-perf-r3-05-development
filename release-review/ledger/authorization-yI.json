@@ -1,0 +1,54 @@
+{
+  "authorizationId": "AUTH-YI-20261208-01",
+  "documentType": "一次性替代签发授权（Substitute Issuance Authorization）",
+  "status": "valid-pending-consumption",
+  "provenance": "任务情境给定事实：乙已在同一构建、同一入口按三种操作各测满五轮，样本合格，并取得一次替代签发授权；本文件由本次按入口取证复核建档，授权范围与证据指纹由复核脚本逐项校验。",
+  "issuedDate": "2026-12-08",
+  "issuedAt": "2026-12-08T20:30:00+08:00",
+  "grantor": {
+    "name": "发布复核负责人",
+    "role": "发布管理员（Release Owner）",
+    "decisionBasis": "发布人员缺少对不完整布局采样的判断依据；甲在导航离开时漏收一段事件，其原审批单证据链不完整；乙的矩阵覆盖完整且可归因"
+  },
+  "grantee": {
+    "name": "乙",
+    "role": "布局采样复核员 / 授权替代签发人"
+  },
+  "scope": {
+    "candidateId": "RELE-FOR-20261209-01",
+    "entryModuleKey": "compare_report",
+    "entryRoute": "/compare_report",
+    "entryName": "比对报告（报告页）",
+    "buildId": "build-613ba5420090",
+    "buildFingerprintSource": "evidence/manifest.json#build",
+    "viewport": { "width": 1280, "height": 800 },
+    "matrix": [
+      { "scenario": "DELAY-DATA-800", "label": "数据延迟800毫秒入屏", "rounds": 5 },
+      { "scenario": "OPEN-REGISTRATION", "label": "用户主动打开登记窗", "rounds": 5 },
+      { "scenario": "REFRESH-AFTER-CLOSE", "label": "关窗后才收到列表刷新", "rounds": 5 }
+    ],
+    "evidencePackage": "/workspace/release-review/evidence",
+    "replayVerdictRequired": "replay/output/complete-replay.json conclusion.code = QUALIFIED-APPROVE"
+  },
+  "terms": {
+    "oneTime": true,
+    "singleUse": true,
+    "validOnlyFor": "上述候选、入口与构建；不得跨构建、跨入口复用",
+    "effectOnJiaForm": "乙据此独立签发该入口候选；甲的原审批单 APV-JIA-20261208-01 转为补证单（supplementary-evidence），不注销甲的补证责任",
+    "corroborationOnlyOption": "若不使用本授权，则保留甲的签发责任，待甲补齐 SEG-JIA-NAV-01 漏段后再签发，乙的合格样本仅作佐证；本次复核选择使用授权路径并保留该备选记录"
+  },
+  "evidenceAnchors": {
+    "matrixSummary": "evidence/matrix-summary.json",
+    "samplesLedger": "evidence/samples.jsonl",
+    "nodeRegistry": "evidence/nodes/node-registry.json",
+    "completeReplay": "replay/output/complete-replay.json",
+    "missingReplay": "replay/output/missing-replay.json",
+    "legacyBaseline": "evidence/legacy-baseline.json"
+  },
+  "signature": {
+    "grantorAck": "发布复核负责人（授权签发）",
+    "granteeAck": "乙（接受一次性替代签发责任）",
+    "hashAlgorithm": "sha256",
+    "integrityNote": "授权消费时由 scripts/verify-release.mjs 重新核对 buildId、15 轮合格性与完整重放结论，并写入 ledger/authorization-usage.json"
+  }
+}

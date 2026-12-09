@@ -1,0 +1,543 @@
+{
+  "registryId": "NODE-REGISTRY-COMPARE_REPORT",
+  "entry": "/compare_report",
+  "buildId": "build-613ba5420090",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "generatedAt": "2026-12-09T00:39:49.617Z",
+  "nodes": {
+    "NODE-ENTRY-ROOT": {
+      "nodeId": "NODE-ENTRY-ROOT",
+      "label": "报告入口根 section.page[data-module=compare_report]",
+      "realNode": {
+        "tag": "section",
+        "testid": null,
+        "className": "page",
+        "id": null,
+        "text": "比对报告对合同新旧版本做逐字比对，检测文本差异。 登记比对报告 导出比对报告清单 比对报告总数7待确认报告0已确认报告2草稿：5待确认：0已确认：2已撤回：0原合同号新合同号差异摘要查询重置条件原合同",
+        "rect": {
+          "top": 98.83,
+          "left": 252.39,
+          "width": 989.22,
+          "height": 1486.88
+        }
+      },
+      "anchorKey": "entryRoot"
+    },
+    "NODE-PAGE-HEAD": {
+      "nodeId": "NODE-PAGE-HEAD",
+      "label": "页头 header.page-head",
+      "realNode": {
+        "tag": "header",
+        "testid": null,
+        "className": "page-head",
+        "id": null,
+        "text": "比对报告对合同新旧版本做逐字比对，检测文本差异。 登记比对报告 导出比对报告清单",
+        "rect": {
+          "top": 98.83,
+          "left": 252.39,
+          "width": 989.22,
+          "height": 67.19
+        }
+      },
+      "anchorKey": "pageHead"
+    },
+    "NODE-H2-TITLE": {
+      "nodeId": "NODE-H2-TITLE",
+      "label": "报告标题 h2「比对报告」",
+      "realNode": {
+        "tag": "h2",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "比对报告",
+        "rect": {
+          "top": 98.83,
+          "left": 252.39,
+          "width": 260,
+          "height": 43.19
+        }
+      },
+      "anchorKey": "title"
+    },
+    "NODE-BTN-OPEN-CREATE": {
+      "nodeId": "NODE-BTN-OPEN-CREATE",
+      "label": "打开登记窗按钮 [data-testid=open-create]",
+      "realNode": {
+        "tag": "button",
+        "testid": "open-create",
+        "className": "btn primary",
+        "id": null,
+        "text": "登记比对报告",
+        "rect": {
+          "top": 112.42,
+          "left": 1007.61,
+          "width": 104,
+          "height": 40
+        }
+      },
+      "anchorKey": "openBtn"
+    },
+    "NODE-STAT-ROW": {
+      "nodeId": "NODE-STAT-ROW",
+      "label": "统计卡行 .stat-row",
+      "realNode": {
+        "tag": "div",
+        "testid": null,
+        "className": "stat-row",
+        "id": null,
+        "text": "比对报告总数7待确认报告0已确认报告2",
+        "rect": {
+          "top": 184.02,
+          "left": 252.39,
+          "width": 989.22,
+          "height": 96.19
+        }
+      },
+      "anchorKey": "statRow"
+    },
+    "NODE-FILTER-BAR": {
+      "nodeId": "NODE-FILTER-BAR",
+      "label": "筛选栏 form.filter-bar",
+      "realNode": {
+        "tag": "form",
+        "testid": null,
+        "className": "filter-bar",
+        "id": null,
+        "text": "原合同号新合同号差异摘要查询重置条件",
+        "rect": {
+          "top": 333.2,
+          "left": 252.39,
+          "width": 989.22,
+          "height": 84
+        }
+      },
+      "anchorKey": "filterBar"
+    },
+    "NODE-TABLE-SCROLL": {
+      "nodeId": "NODE-TABLE-SCROLL",
+      "label": "表格滚动容器 .table-scroll",
+      "realNode": {
+        "tag": "div",
+        "testid": null,
+        "className": "table-scroll",
+        "id": null,
+        "text": "原合同号新合同号差异摘要登记编号负责人生效版本附注当前状态可执行动作CONT-0001CONT-0001-V2违约责任条款修改1处COMP-0001张三V1.0违约金比例从千分之一降至万分之一已确认生",
+        "rect": {
+          "top": 432.2,
+          "left": 252.39,
+          "width": 989.22,
+          "height": 1128.5
+        }
+      },
+      "anchorKey": "tableScroll"
+    },
+    "NODE-DATA-TABLE": {
+      "nodeId": "NODE-DATA-TABLE",
+      "label": "报告数据表 table.data-table",
+      "realNode": {
+        "tag": "table",
+        "testid": null,
+        "className": "data-table",
+        "id": null,
+        "text": "原合同号新合同号差异摘要登记编号负责人生效版本附注当前状态可执行动作CONT-0001CONT-0001-V2违约责任条款修改1处COMP-0001张三V1.0违约金比例从千分之一降至万分之一已确认生",
+        "rect": {
+          "top": 433.2,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 1126.5
+        }
+      },
+      "anchorKey": "table"
+    },
+    "NODE-THEAD": {
+      "nodeId": "NODE-THEAD",
+      "label": "报告表头 thead",
+      "realNode": {
+        "tag": "thead",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "原合同号新合同号差异摘要登记编号负责人生效版本附注当前状态可执行动作",
+        "rect": {
+          "top": 433.2,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 40.5
+        }
+      },
+      "anchorKey": "thead"
+    },
+    "NODE-FOOTER-PAGE-FOOT": {
+      "nodeId": "NODE-FOOTER-PAGE-FOOT",
+      "label": "报告页页脚 footer.page-foot（共 N 条记录）",
+      "realNode": {
+        "tag": "footer",
+        "testid": null,
+        "className": "page-foot",
+        "id": null,
+        "text": "共 7 条比对报告记录",
+        "rect": {
+          "top": 1568.7,
+          "left": 252.39,
+          "width": 989.22,
+          "height": 17
+        }
+      },
+      "anchorKey": "footer"
+    },
+    "NODE-TH-00-原合同号": {
+      "nodeId": "NODE-TH-00-原合同号",
+      "label": "表头列 th「原合同号」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "原合同号",
+        "rect": {
+          "top": 433.2,
+          "left": 253.39,
+          "width": 97.95,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 0
+    },
+    "NODE-TH-01-新合同号": {
+      "nodeId": "NODE-TH-01-新合同号",
+      "label": "表头列 th「新合同号」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "新合同号",
+        "rect": {
+          "top": 433.2,
+          "left": 351.34,
+          "width": 100.34,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 1
+    },
+    "NODE-TH-02-差异摘要": {
+      "nodeId": "NODE-TH-02-差异摘要",
+      "label": "表头列 th「差异摘要」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "差异摘要",
+        "rect": {
+          "top": 433.2,
+          "left": 451.69,
+          "width": 129.45,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 2
+    },
+    "NODE-TH-03-登记编号": {
+      "nodeId": "NODE-TH-03-登记编号",
+      "label": "表头列 th「登记编号」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "登记编号",
+        "rect": {
+          "top": 433.2,
+          "left": 581.14,
+          "width": 97.19,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 3
+    },
+    "NODE-TH-04-负责人": {
+      "nodeId": "NODE-TH-04-负责人",
+      "label": "表头列 th「负责人」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "负责人",
+        "rect": {
+          "top": 433.2,
+          "left": 678.33,
+          "width": 91,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 4
+    },
+    "NODE-TH-05-生效版本": {
+      "nodeId": "NODE-TH-05-生效版本",
+      "label": "表头列 th「生效版本」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "生效版本",
+        "rect": {
+          "top": 433.2,
+          "left": 769.33,
+          "width": 127.08,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 5
+    },
+    "NODE-TH-06-附注": {
+      "nodeId": "NODE-TH-06-附注",
+      "label": "表头列 th「附注」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "附注",
+        "rect": {
+          "top": 433.2,
+          "left": 896.41,
+          "width": 150.67,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 6
+    },
+    "NODE-TH-07-当前状态": {
+      "nodeId": "NODE-TH-07-当前状态",
+      "label": "表头列 th「当前状态」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "当前状态",
+        "rect": {
+          "top": 433.2,
+          "left": 1047.08,
+          "width": 91,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 7
+    },
+    "NODE-TH-08-可执行动作": {
+      "nodeId": "NODE-TH-08-可执行动作",
+      "label": "表头列 th「可执行动作」",
+      "realNode": {
+        "tag": "th",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "可执行动作",
+        "rect": {
+          "top": 433.2,
+          "left": 1138.08,
+          "width": 102.53,
+          "height": 40.5
+        }
+      },
+      "columnIndex": 8
+    },
+    "NODE-ROW-1": {
+      "nodeId": "NODE-ROW-1",
+      "label": "报告数据行 #1 [data-testid=row-1]",
+      "realNode": {
+        "tag": "tr",
+        "testid": "row-1",
+        "className": "",
+        "id": null,
+        "text": "CONT-0001CONT-0001-V2违约责任条款修改1处COMP-0001张三V1.0违约金比例从千分之一降至万分之一已确认生成报告提交确认撤回记录",
+        "rect": {
+          "top": 473.7,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 155.5
+        }
+      }
+    },
+    "NODE-ROW-2": {
+      "nodeId": "NODE-ROW-2",
+      "label": "报告数据行 #2 [data-testid=row-2]",
+      "realNode": {
+        "tag": "tr",
+        "testid": "row-2",
+        "className": "",
+        "id": null,
+        "text": "CONT-0002CONT-0002-V2新增两条知识产权条款COMP-0002李四V1.0差异处涉及秘密信息与专利归属已确认生成报告提交确认撤回记录",
+        "rect": {
+          "top": 629.2,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 155
+        }
+      }
+    },
+    "NODE-ROW-3": {
+      "nodeId": "NODE-ROW-3",
+      "label": "报告数据行 #3 [data-testid=row-3]",
+      "realNode": {
+        "tag": "tr",
+        "testid": "row-3",
+        "className": "",
+        "id": null,
+        "text": "CONT-FOR-OP3-R01CONT-FOR-OP3-R01-V2乙按入口取证OP3第1轮：关窗后列表刷新迟到核验（RPT-OP3-R01）COMP-FOR-OP3-01乙build-613ba5",
+        "rect": {
+          "top": 784.2,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 155
+        }
+      }
+    },
+    "NODE-ROW-4": {
+      "nodeId": "NODE-ROW-4",
+      "label": "报告数据行 #4 [data-testid=row-4]",
+      "realNode": {
+        "tag": "tr",
+        "testid": "row-4",
+        "className": "",
+        "id": null,
+        "text": "CONT-FOR-OP3-R02CONT-FOR-OP3-R02-V2乙按入口取证OP3第2轮：关窗后列表刷新迟到核验（RPT-OP3-R02）COMP-FOR-OP3-02乙build-613ba5",
+        "rect": {
+          "top": 939.2,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 155
+        }
+      }
+    },
+    "NODE-ROW-5": {
+      "nodeId": "NODE-ROW-5",
+      "label": "报告数据行 #5 [data-testid=row-5]",
+      "realNode": {
+        "tag": "tr",
+        "testid": "row-5",
+        "className": "",
+        "id": null,
+        "text": "CONT-FOR-OP3-R03CONT-FOR-OP3-R03-V2乙按入口取证OP3第3轮：关窗后列表刷新迟到核验（RPT-OP3-R03）COMP-FOR-OP3-03乙build-613ba5",
+        "rect": {
+          "top": 1094.2,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 155
+        }
+      }
+    },
+    "NODE-ROW-6": {
+      "nodeId": "NODE-ROW-6",
+      "label": "报告数据行 #6 [data-testid=row-6]",
+      "realNode": {
+        "tag": "tr",
+        "testid": "row-6",
+        "className": "",
+        "id": null,
+        "text": "CONT-FOR-OP3-R04CONT-FOR-OP3-R04-V2乙按入口取证OP3第4轮：关窗后列表刷新迟到核验（RPT-OP3-R04）COMP-FOR-OP3-04乙build-613ba5",
+        "rect": {
+          "top": 1249.2,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 155
+        }
+      }
+    },
+    "NODE-ROW-7": {
+      "nodeId": "NODE-ROW-7",
+      "label": "报告数据行 #7 [data-testid=row-7]",
+      "realNode": {
+        "tag": "tr",
+        "testid": "row-7",
+        "className": "",
+        "id": null,
+        "text": "CONT-FOR-OP3-R05CONT-FOR-OP3-R05-V2乙按入口取证OP3第5轮：关窗后列表刷新迟到核验（RPT-OP3-R05）COMP-FOR-OP3-05乙build-613ba5",
+        "rect": {
+          "top": 1404.2,
+          "left": 253.39,
+          "width": 987.22,
+          "height": 155
+        }
+      }
+    },
+    "NODE-LEGEND": {
+      "nodeId": "NODE-LEGEND",
+      "label": "状态图例 .status-legend",
+      "trackOnly": true,
+      "selector": ".status-legend",
+      "nodeHint": null,
+      "refRect": {
+        "top": 296.2,
+        "left": 252.39,
+        "width": 989.22,
+        "height": 21
+      },
+      "peakRect": {
+        "top": 296.2,
+        "left": 252.39
+      },
+      "maxDeltaTopPx": 0,
+      "maxDeltaLeftPx": 0,
+      "firstReferencedBy": "BASE-REPRO-001"
+    },
+    "NODE-ROW-empty": {
+      "nodeId": "NODE-ROW-empty",
+      "label": "报告表格行 (空态)「暂无比对报告数据，可先登记比对报告」",
+      "trackOnly": true,
+      "selector": "table.data-table tbody tr",
+      "nodeHint": {
+        "tag": "tr",
+        "testid": null,
+        "status": null,
+        "text": "暂无比对报告数据，可先登记比对报告"
+      },
+      "refRect": {
+        "top": 473.7,
+        "left": 253.39,
+        "height": 41
+      },
+      "peakRect": {
+        "top": 473.7,
+        "left": 253.39
+      },
+      "maxDeltaTopPx": 0,
+      "maxDeltaLeftPx": 0,
+      "firstReferencedBy": "RPT-OP1-R01"
+    },
+    "NODE-OTHER-td-x": {
+      "nodeId": "NODE-OTHER-td-x",
+      "label": "未入台账节点 td div.app-shell > main.app-main > section.page > div.table-scroll:nth-of-type(5) > table.data-table > tbody > tr",
+      "realNode": {
+        "tag": "td",
+        "testid": null,
+        "className": "",
+        "id": null,
+        "text": "违约金比例从千分之一降至万分之一",
+        "selectorPath": "div.app-shell > main.app-main > section.page > div.table-scroll:nth-of-type(5) > table.data-table > tbody > tr[data-testid=\"row-1\"] > td:nth-of-type(7)"
+      },
+      "firstReferencedBy": "RPT-OP3-R01"
+    },
+    "NODE-OTHER-td-row-actions": {
+      "nodeId": "NODE-OTHER-td-row-actions",
+      "label": "未入台账节点 td div.app-shell > main.app-main > section.page > div.table-scroll:nth-of-type(5) > table.data-table > tbody > tr",
+      "realNode": {
+        "tag": "td",
+        "testid": null,
+        "className": "row-actions",
+        "id": null,
+        "text": "生成报告提交确认撤回记录",
+        "selectorPath": "div.app-shell > main.app-main > section.page > div.table-scroll:nth-of-type(5) > table.data-table > tbody > tr[data-testid=\"row-1\"] > td.row-actions:nth-of-type(9)"
+      },
+      "firstReferencedBy": "RPT-OP3-R01"
+    }
+  }
+}

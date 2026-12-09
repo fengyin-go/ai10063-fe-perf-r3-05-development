@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-09T00:47:52.233Z",
+  "page": "/release_mgmt",
+  "candidateId": "RELE-FOR-20261209-01",
+  "appStatus": "已发布",
+  "inPage": {
+    "complete": {
+      "coverage": {
+        "DELAY-DATA-800": {
+          "collected": 5,
+          "qualified": 5,
+          "required": 5
+        },
+        "OPEN-REGISTRATION": {
+          "collected": 5,
+          "qualified": 5,
+          "required": 5
+        },
+        "REFRESH-AFTER-CLOSE": {
+          "collected": 5,
+          "qualified": 5,
+          "required": 5
+        }
+      },
+      "gaps": [],
+      "verdict": "QUALIFIED-APPROVE"
+    },
+    "missing": {
+      "coverage": {
+        "DELAY-DATA-800": {
+          "collected": 0,
+          "qualified": 0,
+          "required": 5
+        },
+        "OPEN-REGISTRATION": {
+          "collected": 0,
+          "qualified": 0,
+          "required": 5
+        },
+        "REFRESH-AFTER-CLOSE": {
+          "collected": 0,
+          "qualified": 0,
+          "required": 5
+        }
+      },
+      "gaps": [
+        "SEG-JIA-NAV-01"
+      ],
+      "verdict": "INCOMPLETE-HOLD"
+    }
+  },
+  "nodeEngine": {
+    "complete": {
+      "code": "QUALIFIED-APPROVE",
+      "decision": "APPROVE"
+    },
+    "missing": {
+      "code": "INCOMPLETE-HOLD",
+      "decision": "HOLD-SUPPLEMENT"
+    }
+  },
+  "verdictsMatch": true
+}

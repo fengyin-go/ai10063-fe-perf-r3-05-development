@@ -1,0 +1,118 @@
+{
+  "candidateId": "RELE-FOR-20261209-01",
+  "entry": "compare_report",
+  "buildId": "build-613ba5420090",
+  "generatedAt": "2026-12-09T00:47:23.935Z",
+  "sameCandidate": true,
+  "complete": {
+    "stream": "replay/streams/complete.jsonl",
+    "eventCount": 183,
+    "segmentCount": 15,
+    "verdict": {
+      "code": "QUALIFIED-APPROVE",
+      "releaseDecision": "APPROVE",
+      "label": "完整重放：矩阵完整、节点可溯、零偏移留档 → 候选入口具备签发依据",
+      "signerEligible": true,
+      "blocksIssuance": []
+    },
+    "scenarioCoverage": {
+      "DELAY-DATA-800": {
+        "collected": 5,
+        "qualified": 5,
+        "required": 5,
+        "zero": 0,
+        "offsetEntries": 70,
+        "maxOffset": 0.221875
+      },
+      "OPEN-REGISTRATION": {
+        "collected": 5,
+        "qualified": 5,
+        "required": 5,
+        "zero": 5,
+        "offsetEntries": 0,
+        "maxOffset": 0
+      },
+      "REFRESH-AFTER-CLOSE": {
+        "collected": 5,
+        "qualified": 5,
+        "required": 5,
+        "zero": 0,
+        "offsetEntries": 18,
+        "maxOffset": 0.30875
+      }
+    }
+  },
+  "missingSegment": {
+    "stream": "replay/streams/missing-segment.jsonl",
+    "eventCount": 7,
+    "segmentCount": 2,
+    "verdict": {
+      "code": "INCOMPLETE-HOLD",
+      "releaseDecision": "HOLD-SUPPLEMENT",
+      "label": "缺段/覆盖不足重放：采样不完整，不能据此独立签发 → 退回补证",
+      "signerEligible": false,
+      "blocksIssuance": [
+        "MATRIX_15_ROUNDS",
+        "NO_SEGMENT_GAP"
+      ],
+      "gapSegmentIds": [
+        "SEG-JIA-NAV-01"
+      ],
+      "droppedSegments": []
+    },
+    "gaps": [
+      {
+        "gapSegmentId": "SEG-JIA-NAV-01",
+        "segmentId": "JIA-NAV-001",
+        "boundary": "甲在登记窗打开期间导航离开 /compare_report → /release_mgmt",
+        "lostScope": "开窗之后、关闭与后续采样段；旧页面探测缓冲随文档销毁，未刷出的事件无法回收"
+      }
+    ],
+    "legacyRouting": {
+      "segmentIds": [
+        "LEGACY-BASELINE-000"
+      ],
+      "recordedOffsets": [
+        {
+          "segmentId": "LEGACY-BASELINE-000",
+          "offset": 0.02328,
+          "sources": [
+            "NODE-FOOTER-PAGE-FOOT",
+            "NODE-THEAD"
+          ]
+        }
+      ],
+      "offsetEventsRoutedBack": 0,
+      "note": "旧页面/旧代次条目仅回到旧样本，不参与当前矩阵覆盖与聚合"
+    }
+  },
+  "dropOneSegment": {
+    "dropped": "RPT-OP3-R05",
+    "verdict": {
+      "code": "INCOMPLETE-HOLD",
+      "releaseDecision": "HOLD-SUPPLEMENT",
+      "label": "缺段/覆盖不足重放：采样不完整，不能据此独立签发 → 退回补证",
+      "signerEligible": false,
+      "blocksIssuance": [
+        "MATRIX_15_ROUNDS"
+      ],
+      "gapSegmentIds": [],
+      "droppedSegments": [
+        "RPT-OP3-R05"
+      ]
+    },
+    "failedChecks": [
+      "MATRIX_15_ROUNDS"
+    ]
+  },
+  "oldPageRouting": {
+    "matrixAggregateUnchanged": true,
+    "lateEntryRoutedToLegacySample": true
+  },
+  "reconciliation": {
+    "appCandidateExpectedStatusAfterYiSign": "已发布",
+    "completeReplaySupportsIssuance": true,
+    "missingReplayBlocksSoloSign": true,
+    "businessDecision": "乙凭完整合格矩阵与一次性替代签发授权独立签发候选；甲原审批单转为补证，甲仍负 SEG-JIA-NAV-01 补采动作"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "recordId": "LEGACY-BASELINE-000",
+  "kind": "legacy-baseline-sample",
+  "sampleGeneration": "legacy-old-page",
+  "archivedAt": "2026-12-09T00:39:49.702Z",
+  "provenance": "发布人员在报告页完成一次开窗与关闭后记录的浏览器基线样本（任务情境给定事实，2026-12-08）",
+  "entry": "compare_report",
+  "route": "/compare_report",
+  "protocol": "打开报告页 → 完成一次登记窗开窗 → 关闭",
+  "recordedOffset": 0.02328,
+  "offsetMetric": {
+    "value": 0.02328,
+    "unit": "normalized-offset",
+    "note": "原始基线采集器口径未随附；本复核采用 offset_ratio_v1=锚点节点最大位移/视口高度800 作为统一口径，历史值原样保留，不用新矩阵实测值覆盖或反推。"
+  },
+  "attributedSources": [
+    {
+      "nodeId": "NODE-FOOTER-PAGE-FOOT",
+      "label": "报告页页脚 footer.page-foot",
+      "role": "页脚"
+    },
+    {
+      "nodeId": "NODE-THEAD",
+      "label": "报告表头 table.data-table thead",
+      "role": "表头"
+    }
+  ],
+  "lateEntryRouting": "旧页面迟到的条目只能回到本旧样本 LEGACY-BASELINE-000；严禁并入乙在当前构建的 15 轮矩阵聚合。",
+  "buildFingerprintNote": "旧基线对应的页面构建指纹未随样本提供；乙的矩阵固定在本次生产构建 build-613ba5420090，两者按 sampleGeneration 隔离。"
+}

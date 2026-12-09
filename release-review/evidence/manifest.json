@@ -1,0 +1,585 @@
+{
+  "reviewId": "ENTRY-FORENSIC-COMPARE_REPORT-20261209",
+  "candidateId": "RELE-FOR-20261209-01",
+  "startedAt": "2026-12-09T00:39:00.341Z",
+  "finishedAt": "2026-12-09T00:39:49.705Z",
+  "entry": {
+    "moduleKey": "compare_report",
+    "route": "/compare_report",
+    "name": "比对报告（报告页）",
+    "entryRootSelector": "section.page[data-module=\"compare_report\"]"
+  },
+  "build": {
+    "buildId": "build-613ba5420090",
+    "distHashFull": "613ba5420090a214a3635d493718f9689305c7961c6ddf4b7d30b1075be0211a",
+    "assetFiles": [
+      "assets/index-Cj8xDcC7.js",
+      "assets/index-DrzDviVp.css"
+    ],
+    "indexHtmlHash": "41e28f498bae0a82",
+    "fileCount": 7
+  },
+  "browser": {
+    "engine": "Playwright bundled Chromium (production Chromium build)",
+    "version": "145.0.7632.0",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.0 Safari/537.36",
+    "headless": true,
+    "arch": "arm64",
+    "platform": "linux"
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "fixed": true
+  },
+  "fonts": {
+    "cjk": [
+      "WenQuanYi Micro Hei Mono,文泉驛等寬微米黑,文泉驿等宽微米黑",
+      "WenQuanYi Zen Hei Mono,文泉驛等寬正黑,文泉驿等宽正黑",
+      "WenQuanYi Micro Hei,文泉驛微米黑,文泉驿微米黑",
+      "WenQuanYi Zen Hei Sharp,文泉驛點陣正黑,文泉驿点阵正黑",
+      "WenQuanYi Zen Hei,文泉驛正黑,文泉驿正黑"
+    ],
+    "note": "容器无 root，WenQuanYi Micro Hei/Zen Hei 以用户字体目录本地安装，保证中文节点按真实字形排版"
+  },
+  "policy": {
+    "metric": "offset_ratio_v1",
+    "metricDefinition": "操作窗口内全部锚点节点相对 op-reference 参考帧的最大位移欧氏距离 / 视口高度 800",
+    "zeroThresholdPx": 0.5,
+    "matrix": [
+      {
+        "scenario": "DELAY-DATA-800",
+        "label": "数据延迟800毫秒入屏",
+        "rounds": 5
+      },
+      {
+        "scenario": "OPEN-REGISTRATION",
+        "label": "用户主动打开登记窗",
+        "rounds": 5
+      },
+      {
+        "scenario": "REFRESH-AFTER-CLOSE",
+        "label": "关窗后才收到列表刷新",
+        "rounds": 5
+      }
+    ],
+    "qualification": "每轮探针完整、视口正确、标记齐全、偏移来源全部解析到真实节点、场景时序断言通过；三场景各5轮全部合格",
+    "oldSampleRouting": "legacy-old-page 记录只能回到 LEGACY-BASELINE-000"
+  },
+  "runs": [
+    {
+      "runId": "BASE-REPRO-001",
+      "scenario": "BASELINE-OPENCLOSE",
+      "round": 1,
+      "actor": "复核执行（基线协议校准）",
+      "qualified": true,
+      "sampleOffset": 0,
+      "zeroOffset": true,
+      "offsetEntries": 0
+    },
+    {
+      "runId": "RPT-OP1-R01",
+      "scenario": "DELAY-DATA-800",
+      "round": 1,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.221875,
+      "zeroOffset": false,
+      "offsetEntries": 14
+    },
+    {
+      "runId": "RPT-OP1-R02",
+      "scenario": "DELAY-DATA-800",
+      "round": 2,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.221875,
+      "zeroOffset": false,
+      "offsetEntries": 14
+    },
+    {
+      "runId": "RPT-OP1-R03",
+      "scenario": "DELAY-DATA-800",
+      "round": 3,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.221875,
+      "zeroOffset": false,
+      "offsetEntries": 14
+    },
+    {
+      "runId": "RPT-OP1-R04",
+      "scenario": "DELAY-DATA-800",
+      "round": 4,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.221875,
+      "zeroOffset": false,
+      "offsetEntries": 14
+    },
+    {
+      "runId": "RPT-OP1-R05",
+      "scenario": "DELAY-DATA-800",
+      "round": 5,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.221875,
+      "zeroOffset": false,
+      "offsetEntries": 14
+    },
+    {
+      "runId": "RPT-OP2-R01",
+      "scenario": "OPEN-REGISTRATION",
+      "round": 1,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0,
+      "zeroOffset": true,
+      "offsetEntries": 0
+    },
+    {
+      "runId": "RPT-OP2-R02",
+      "scenario": "OPEN-REGISTRATION",
+      "round": 2,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0,
+      "zeroOffset": true,
+      "offsetEntries": 0
+    },
+    {
+      "runId": "RPT-OP2-R03",
+      "scenario": "OPEN-REGISTRATION",
+      "round": 3,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0,
+      "zeroOffset": true,
+      "offsetEntries": 0
+    },
+    {
+      "runId": "RPT-OP2-R04",
+      "scenario": "OPEN-REGISTRATION",
+      "round": 4,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0,
+      "zeroOffset": true,
+      "offsetEntries": 0
+    },
+    {
+      "runId": "RPT-OP2-R05",
+      "scenario": "OPEN-REGISTRATION",
+      "round": 5,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0,
+      "zeroOffset": true,
+      "offsetEntries": 0
+    },
+    {
+      "runId": "RPT-OP3-R01",
+      "scenario": "REFRESH-AFTER-CLOSE",
+      "round": 1,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.30875,
+      "zeroOffset": false,
+      "offsetEntries": 14
+    },
+    {
+      "runId": "RPT-OP3-R02",
+      "scenario": "REFRESH-AFTER-CLOSE",
+      "round": 2,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.19375,
+      "zeroOffset": false,
+      "offsetEntries": 1
+    },
+    {
+      "runId": "RPT-OP3-R03",
+      "scenario": "REFRESH-AFTER-CLOSE",
+      "round": 3,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.19375,
+      "zeroOffset": false,
+      "offsetEntries": 1
+    },
+    {
+      "runId": "RPT-OP3-R04",
+      "scenario": "REFRESH-AFTER-CLOSE",
+      "round": 4,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.19375,
+      "zeroOffset": false,
+      "offsetEntries": 1
+    },
+    {
+      "runId": "RPT-OP3-R05",
+      "scenario": "REFRESH-AFTER-CLOSE",
+      "round": 5,
+      "actor": "乙",
+      "qualified": true,
+      "sampleOffset": 0.19375,
+      "zeroOffset": false,
+      "offsetEntries": 1
+    },
+    {
+      "runId": "JIA-NAV-001",
+      "scenario": "JIA-NAV-LOSS",
+      "round": 1,
+      "actor": "甲",
+      "qualified": true,
+      "sampleOffset": 0,
+      "zeroOffset": true,
+      "offsetEntries": 0
+    }
+  ],
+  "matrixSummary": {
+    "totalRuns": 15,
+    "allQualified": true,
+    "byScenario": [
+      {
+        "scenario": "DELAY-DATA-800",
+        "scenarioLabel": "数据延迟800毫秒入屏",
+        "rounds": [
+          {
+            "runId": "RPT-OP1-R01",
+            "round": 1,
+            "sampleOffset": 0.221875,
+            "maxDisplacementPx": 177.5,
+            "clsAll": 0.009516,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 14,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT",
+              "NODE-TH-06-附注",
+              "NODE-TH-05-生效版本",
+              "NODE-TH-02-差异摘要",
+              "NODE-TH-08-可执行动作",
+              "NODE-TH-01-新合同号",
+              "NODE-TH-03-登记编号",
+              "NODE-TH-04-负责人",
+              "NODE-TH-07-当前状态"
+            ]
+          },
+          {
+            "runId": "RPT-OP1-R02",
+            "round": 2,
+            "sampleOffset": 0.221875,
+            "maxDisplacementPx": 177.5,
+            "clsAll": 0.009516,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 14,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT",
+              "NODE-TH-06-附注",
+              "NODE-TH-05-生效版本",
+              "NODE-TH-02-差异摘要",
+              "NODE-TH-08-可执行动作",
+              "NODE-TH-01-新合同号",
+              "NODE-TH-03-登记编号",
+              "NODE-TH-04-负责人",
+              "NODE-TH-07-当前状态"
+            ]
+          },
+          {
+            "runId": "RPT-OP1-R03",
+            "round": 3,
+            "sampleOffset": 0.221875,
+            "maxDisplacementPx": 177.5,
+            "clsAll": 0.009516,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 14,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT",
+              "NODE-TH-06-附注",
+              "NODE-TH-05-生效版本",
+              "NODE-TH-02-差异摘要",
+              "NODE-TH-08-可执行动作",
+              "NODE-TH-01-新合同号",
+              "NODE-TH-03-登记编号",
+              "NODE-TH-04-负责人",
+              "NODE-TH-07-当前状态"
+            ]
+          },
+          {
+            "runId": "RPT-OP1-R04",
+            "round": 4,
+            "sampleOffset": 0.221875,
+            "maxDisplacementPx": 177.5,
+            "clsAll": 0.009516,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 14,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT",
+              "NODE-TH-06-附注",
+              "NODE-TH-05-生效版本",
+              "NODE-TH-02-差异摘要",
+              "NODE-TH-08-可执行动作",
+              "NODE-TH-01-新合同号",
+              "NODE-TH-03-登记编号",
+              "NODE-TH-04-负责人",
+              "NODE-TH-07-当前状态"
+            ]
+          },
+          {
+            "runId": "RPT-OP1-R05",
+            "round": 5,
+            "sampleOffset": 0.221875,
+            "maxDisplacementPx": 177.5,
+            "clsAll": 0.009516,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 14,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT",
+              "NODE-TH-06-附注",
+              "NODE-TH-05-生效版本",
+              "NODE-TH-02-差异摘要",
+              "NODE-TH-08-可执行动作",
+              "NODE-TH-01-新合同号",
+              "NODE-TH-03-登记编号",
+              "NODE-TH-04-负责人",
+              "NODE-TH-07-当前状态"
+            ]
+          }
+        ],
+        "qualifiedRounds": 5,
+        "zeroRounds": 0,
+        "offsets": [
+          0.221875,
+          0.221875,
+          0.221875,
+          0.221875,
+          0.221875
+        ],
+        "roundCount": 5,
+        "meanOffset": 0.221875,
+        "maxOffset": 0.221875,
+        "qualified": true
+      },
+      {
+        "scenario": "OPEN-REGISTRATION",
+        "scenarioLabel": "用户主动打开登记窗",
+        "rounds": [
+          {
+            "runId": "RPT-OP2-R01",
+            "round": 1,
+            "sampleOffset": 0,
+            "maxDisplacementPx": 0,
+            "clsAll": 0.009516,
+            "zeroOffset": true,
+            "qualified": true,
+            "offsetEntryCount": 0,
+            "nodeSources": []
+          },
+          {
+            "runId": "RPT-OP2-R02",
+            "round": 2,
+            "sampleOffset": 0,
+            "maxDisplacementPx": 0,
+            "clsAll": 0.009516,
+            "zeroOffset": true,
+            "qualified": true,
+            "offsetEntryCount": 0,
+            "nodeSources": []
+          },
+          {
+            "runId": "RPT-OP2-R03",
+            "round": 3,
+            "sampleOffset": 0,
+            "maxDisplacementPx": 0,
+            "clsAll": 0.009516,
+            "zeroOffset": true,
+            "qualified": true,
+            "offsetEntryCount": 0,
+            "nodeSources": []
+          },
+          {
+            "runId": "RPT-OP2-R04",
+            "round": 4,
+            "sampleOffset": 0,
+            "maxDisplacementPx": 0,
+            "clsAll": 0.009516,
+            "zeroOffset": true,
+            "qualified": true,
+            "offsetEntryCount": 0,
+            "nodeSources": []
+          },
+          {
+            "runId": "RPT-OP2-R05",
+            "round": 5,
+            "sampleOffset": 0,
+            "maxDisplacementPx": 0,
+            "clsAll": 0.009516,
+            "zeroOffset": true,
+            "qualified": true,
+            "offsetEntryCount": 0,
+            "nodeSources": []
+          }
+        ],
+        "qualifiedRounds": 5,
+        "zeroRounds": 5,
+        "offsets": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "roundCount": 5,
+        "meanOffset": 0,
+        "maxOffset": 0,
+        "qualified": true
+      },
+      {
+        "scenario": "REFRESH-AFTER-CLOSE",
+        "scenarioLabel": "关窗后才收到列表刷新",
+        "rounds": [
+          {
+            "runId": "RPT-OP3-R01",
+            "round": 1,
+            "sampleOffset": 0.30875,
+            "maxDisplacementPx": 247,
+            "clsAll": 0.070582,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 14,
+            "nodeSources": [
+              "NODE-ROW-2",
+              "NODE-OTHER-td-x",
+              "NODE-OTHER-td-row-actions",
+              "NODE-FOOTER-PAGE-FOOT",
+              "NODE-TH-01-新合同号",
+              "NODE-TH-03-登记编号",
+              "NODE-TH-04-负责人",
+              "NODE-TH-05-生效版本",
+              "NODE-TH-06-附注",
+              "NODE-TH-07-当前状态",
+              "NODE-TH-08-可执行动作"
+            ]
+          },
+          {
+            "runId": "RPT-OP3-R02",
+            "round": 2,
+            "sampleOffset": 0.19375,
+            "maxDisplacementPx": 155,
+            "clsAll": 0.017269,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 1,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT"
+            ]
+          },
+          {
+            "runId": "RPT-OP3-R03",
+            "round": 3,
+            "sampleOffset": 0.19375,
+            "maxDisplacementPx": 155,
+            "clsAll": 0.023574,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 1,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT"
+            ]
+          },
+          {
+            "runId": "RPT-OP3-R04",
+            "round": 4,
+            "sampleOffset": 0.19375,
+            "maxDisplacementPx": 155,
+            "clsAll": 0.029879,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 1,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT"
+            ]
+          },
+          {
+            "runId": "RPT-OP3-R05",
+            "round": 5,
+            "sampleOffset": 0.19375,
+            "maxDisplacementPx": 155,
+            "clsAll": 0.036185,
+            "zeroOffset": false,
+            "qualified": true,
+            "offsetEntryCount": 1,
+            "nodeSources": [
+              "NODE-FOOTER-PAGE-FOOT"
+            ]
+          }
+        ],
+        "qualifiedRounds": 5,
+        "zeroRounds": 0,
+        "offsets": [
+          0.30875,
+          0.19375,
+          0.19375,
+          0.19375,
+          0.19375
+        ],
+        "roundCount": 5,
+        "meanOffset": 0.21675,
+        "maxOffset": 0.30875,
+        "qualified": true
+      }
+    ],
+    "zeroOffsetRuns": [
+      "RPT-OP2-R01",
+      "RPT-OP2-R02",
+      "RPT-OP2-R03",
+      "RPT-OP2-R04",
+      "RPT-OP2-R05"
+    ],
+    "totalOffsetEntries": 88
+  },
+  "baselineRepro": {
+    "runId": "BASE-REPRO-001",
+    "qualified": true,
+    "sampleOffset": 0,
+    "zeroOffset": true,
+    "reason": []
+  },
+  "jiaNavigationLoss": {
+    "gapSegmentId": "SEG-JIA-NAV-01",
+    "boundary": "甲在登记窗打开期间导航离开 /compare_report → /release_mgmt",
+    "lostScope": "开窗之后、关闭与后续采样段；旧页面探测缓冲随文档销毁，未刷出的事件无法回收",
+    "afterNavigationProbeState": {
+      "url": "/release_mgmt",
+      "probePresent": true,
+      "jiaMarkersSurvived": false,
+      "markerCount": 0
+    },
+    "routingRule": "旧页面迟到的条目只能回到旧样本 LEGACY-BASELINE-000 / 甲残缺采集，不得并入乙的当前矩阵"
+  },
+  "legacyBaseline": {
+    "recordId": "LEGACY-BASELINE-000",
+    "recordedOffset": 0.02328,
+    "value": 0.02328,
+    "sources": [
+      {
+        "nodeId": "NODE-FOOTER-PAGE-FOOT",
+        "label": "报告页页脚 footer.page-foot",
+        "role": "页脚"
+      },
+      {
+        "nodeId": "NODE-THEAD",
+        "label": "报告表头 table.data-table thead",
+        "role": "表头"
+      }
+    ]
+  },
+  "fatal": []
+}

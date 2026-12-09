@@ -1,0 +1,44 @@
+{
+  "decisionId": "DEC-ENTRY-COMPARE_REPORT-20261209",
+  "decidedAt": "2026-12-09T00:48:00Z",
+  "reviewId": "ENTRY-FORENSIC-COMPARE_REPORT-20261209",
+  "candidateId": "RELE-FOR-20261209-01",
+  "candidateAppRecord": { "module": "release_mgmt", "id": 3, "registerNo": "RELE-FOR-20261209-01", "appStatus": "已发布", "listPageDataStatus": "已发布" },
+  "entry": { "moduleKey": "compare_report", "route": "/compare_report", "name": "比对报告（报告页）", "buildId": "build-613ba5420090" },
+  "checkpointQuestion": "这一时点该入口是否可批准？谁仍有补证或签发动作？",
+  "eligibility": {
+    "approvableAtCheckpoint": true,
+    "basis": [
+      "乙在同一构建 build-613ba5420090、同一入口 /compare_report 完成三操作各5轮共15轮，脚本核验全部 qualified=true（evidence/matrix-summary.json, manifest.matrixSummary.allQualified=true）",
+      "88 条操作窗口偏移条目全部连到真实节点（footer.page-foot、thead 各 th、数据行/单元格）并带操作时间；7 个零偏移轮次（BASE 复现 + OP2×5 + JIA）完整留档",
+      "完整重放结论 QUALIFIED-APPROVE（replay/output/complete-replay.json）；缺段重放结论 INCOMPLETE-HOLD（replay/output/missing-replay.json）；丢段敏感性与旧样本路由核对通过",
+      "乙持有一次性替代签发授权 AUTH-YI-20261208-01，范围（候选/入口/构建/矩阵）经 scripts/verify-release.mjs 逐项校验有效",
+      "候选在版本发布列表页经真实浏览器操作由 审核中 → 已发布，DOM data-status 与 API 一致；甲/乙/复核负责人三条操作日志可按提交人查回"
+    ]
+  },
+  "selectedPath": {
+    "pathId": "A",
+    "title": "由乙独立签发该入口，甲的原审批单转为补证",
+    "executed": true,
+    "actionsTaken": [
+      { "actor": "甲", "action": "登记候选 RELE-FOR-20261209-01（负责人=甲）并提交审核，原审批单 APV-JIA-20261208-01 进入待签", "at": "2026-12-09T00:47:48.533Z", "evidence": "evidence/screenshots/release/release-03-jia-created-draft.png, release-04-jia-submitted-pending.png; audit_log#4 AUDI-FOR-20261209-01" },
+      { "actor": "乙", "action": "校验授权与重放结论后在列表页点击「确认发布」，候选签发为已发布", "at": "2026-12-09T00:47:49.713Z", "evidence": "evidence/screenshots/release/release-05-yi-signed-published.png; release_mgmt#3; audit_log#5 AUDI-FOR-20261209-02; ledger/authorization-usage.json" },
+      { "actor": "发布复核负责人", "action": "登记补证要求 SUP-JIA-SEG-JIA-NAV-01 与旧样本路由约束", "at": "2026-12-09T00:47:49.816Z", "evidence": "audit_log#6 AUDI-FOR-20261209-03; ledger/traceability-check.json" }
+    ]
+  },
+  "alternativePathRetained": {
+    "pathId": "B",
+    "title": "保留甲的签发责任，待甲补齐 SEG-JIA-NAV-01 后再签发，乙的合格样本仅作佐证",
+    "notSelectedReason": "乙的同构建同入口 15 轮矩阵已完整覆盖该入口的三类风险操作且授权明确为一次性替代签发；继续悬置会使发布复核缺少判断依据。路径 B 的台账与缺段重放结论保留，作为甲补证完成后的复核入口。"
+  },
+  "remainingActions": [
+    { "actionId": "SUP-JIA-SEG-JIA-NAV-01", "actor": "甲", "action": "按同一构建/入口补采导航离开漏收段 SEG-JIA-NAV-01（开窗-关闭全周期，偏移连真实节点与时间，零偏移留档），提交补证并回写 APV-JIA-20261208-01", "status": "open", "blocks": "甲原审批单的补证闭环（不撤销乙已完成的替代签发）" },
+    { "actor": "乙", "action": "无未完成签发动作（一次性授权已消费并记录于 ledger/authorization-usage.json）", "status": "completed" }
+  ],
+  "oldSampleRule": "LEGACY-BASELINE-000 的 0.02328（页脚/表头）与甲残缺流属于旧页面样本；任何迟到条目只能回到旧样本，已由 replay/output/old-page-routing-check.json 验证不改变当前矩阵聚合。",
+  "replayReconciliation": {
+    "browserOnListPage": "replay/output/browser-reconciliation.json",
+    "verdictsMatch": true,
+    "overlayScreenshot": "evidence/screenshots/release/release-08-replay-overlay-on-list.png"
+  }
+}

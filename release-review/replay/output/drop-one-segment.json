@@ -1,0 +1,104 @@
+{
+  "candidateId": "RELE-FOR-20261209-01",
+  "entry": "compare_report",
+  "replayedAt": "2026-12-09T00:47:23.934Z",
+  "mode": "drop-one-segment",
+  "eventCount": 175,
+  "droppedEventCount": 8,
+  "segmentCount": 14,
+  "checks": [
+    {
+      "code": "MATRIX_15_ROUNDS",
+      "ok": false,
+      "detail": "DELAY-DATA-800:5/5合格；OPEN-REGISTRATION:5/5合格；REFRESH-AFTER-CLOSE:4/5合格"
+    },
+    {
+      "code": "OFFSET_ENTRIES_LINKED_TO_REAL_NODES",
+      "ok": true,
+      "detail": "linked=87 unlinked=0"
+    },
+    {
+      "code": "OFFSET_ENTRIES_TIMED",
+      "ok": true,
+      "detail": "timed=87/87"
+    },
+    {
+      "code": "ZERO_OFFSET_ARCHIVED",
+      "ok": true,
+      "detail": "零偏移轮次已随 run-result/zero-run 留档（OP2 五轮均为零）"
+    },
+    {
+      "code": "NO_SEGMENT_GAP",
+      "ok": true,
+      "detail": "无缺口段"
+    },
+    {
+      "code": "OLD_SAMPLE_ISOLATED",
+      "ok": true,
+      "detail": "legacy 事件 0 条已路由回旧样本 （无）"
+    },
+    {
+      "code": "DROP_SEGMENTS_APPLIED",
+      "ok": true,
+      "detail": "丢弃段 RPT-OP3-R05（涉及事件 8）"
+    }
+  ],
+  "byScenario": {
+    "DELAY-DATA-800": {
+      "scenario": "DELAY-DATA-800",
+      "label": "数据延迟800毫秒入屏",
+      "requiredRounds": 5,
+      "collectedRounds": 5,
+      "qualifiedRounds": 5,
+      "zeroOffsetRounds": 0,
+      "offsetEntries": 70,
+      "maxOffsetRatio": 0.221875,
+      "meanOffsetRatio": 0.066917,
+      "coverageComplete": true
+    },
+    "OPEN-REGISTRATION": {
+      "scenario": "OPEN-REGISTRATION",
+      "label": "用户主动打开登记窗",
+      "requiredRounds": 5,
+      "collectedRounds": 5,
+      "qualifiedRounds": 5,
+      "zeroOffsetRounds": 5,
+      "offsetEntries": 0,
+      "maxOffsetRatio": 0,
+      "meanOffsetRatio": 0,
+      "coverageComplete": true
+    },
+    "REFRESH-AFTER-CLOSE": {
+      "scenario": "REFRESH-AFTER-CLOSE",
+      "label": "关窗后才收到列表刷新",
+      "requiredRounds": 5,
+      "collectedRounds": 4,
+      "qualifiedRounds": 4,
+      "zeroOffsetRounds": 0,
+      "offsetEntries": 17,
+      "maxOffsetRatio": 0.30875,
+      "meanOffsetRatio": 0.079816,
+      "coverageComplete": false
+    }
+  },
+  "legacySampleRouting": {
+    "segmentIds": [],
+    "recordedOffsets": [],
+    "offsetEventsRoutedBack": 0,
+    "note": "旧页面/旧代次条目仅回到旧样本，不参与当前矩阵覆盖与聚合"
+  },
+  "gaps": [],
+  "conclusion": {
+    "code": "INCOMPLETE-HOLD",
+    "releaseDecision": "HOLD-SUPPLEMENT",
+    "label": "缺段/覆盖不足重放：采样不完整，不能据此独立签发 → 退回补证",
+    "signerEligible": false,
+    "blocksIssuance": [
+      "MATRIX_15_ROUNDS"
+    ],
+    "gapSegmentIds": [],
+    "droppedSegments": [
+      "RPT-OP3-R05"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "approvalFormId": "APV-JIA-20261208-01",
+  "documentType": "版本发布原审批单（待签）",
+  "owner": { "name": "甲", "role": "该入口原审批签发人 / 候选提交人" },
+  "candidateId": "RELE-FOR-20261209-01",
+  "entry": { "moduleKey": "compare_report", "route": "/compare_report", "name": "比对报告（报告页）" },
+  "buildId": "build-613ba5420090",
+  "checkpointState": {
+    "status": "待签（pending signature）",
+    "appStatusBeforeReview": "审核中",
+    "basisSamples": [
+      {
+        "recordId": "LEGACY-BASELINE-000",
+        "kind": "一次开窗-关闭基线样本",
+        "recordedOffset": 0.02328,
+        "attributedSources": ["NODE-FOOTER-PAGE-FOOT", "NODE-THEAD"],
+        "sampleGeneration": "legacy-old-page",
+        "caveat": "仅一次基线样本，缺少三操作×5轮矩阵；原始采集口径未随附"
+      },
+      {
+        "recordId": "JIA-NAV-001",
+        "kind": "甲导航离开时的残缺采集",
+        "gapSegmentId": "SEG-JIA-NAV-01",
+        "lossDescription": "登记窗打开期间导航离开报告页，旧页面探测缓冲随文档销毁，开窗之后/关闭及后续事件段漏收"
+      }
+    ],
+    "completenessFinding": "甲的审批依据属于不完整布局采样：单次基线 + 导航漏段；缺段重放结论 INCOMPLETE-HOLD（MATRIX_15_ROUNDS、NO_SEGMENT_GAP 未通过）"
+  },
+  "requiredSupplement": {
+    "actionId": "SUP-JIA-SEG-JIA-NAV-01",
+    "actor": "甲",
+    "action": "按同一构建、同一入口补采 SEG-JIA-NAV-01 漏收事件段（开窗-关闭全周期，事件须连真实节点与操作时间，零偏移留档），并重新提交补证",
+    "status": "open（截至本次复核签发时点仍未完成）",
+    "routingConstraint": "补采/迟到的旧页面条目只能回到旧样本 LEGACY-BASELINE-000 与甲的残缺采集，不得并入乙的当前矩阵"
+  },
+  "dispositionOptions": [
+    {
+      "path": "A-乙替代签发（本次执行）",
+      "description": "乙持 AUTH-YI-20261208-01 独立签发候选；甲原审批单转为补证单，甲仍负 SUP-JIA-SEG-JIA-NAV-01 补证动作",
+      "selected": true
+    },
+    {
+      "path": "B-保留甲签发责任",
+      "description": "不使用替代授权；待甲补齐漏段并重新取证后由甲签发，乙的 15 轮合格样本仅作佐证",
+      "selected": false,
+      "keptAsAlternative": true
+    }
+  ]
+}

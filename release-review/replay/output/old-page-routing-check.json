@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-09T00:47:23.935Z",
+  "injectedLateOldEntry": {
+    "eventId": "LATE-OLD-ENTRY-001",
+    "sampleGeneration": "legacy-old-page",
+    "offsetRatio": 0.02328
+  },
+  "matrixOp1OffsetEntriesBefore": 70,
+  "matrixOp1OffsetEntriesAfter": 70,
+  "matrixAggregateUnchanged": true,
+  "lateEntryRoutedToLegacySample": true,
+  "legacyRouting": {
+    "segmentIds": [
+      "LEGACY-BASELINE-000-LATE"
+    ],
+    "recordedOffsets": [],
+    "offsetEventsRoutedBack": 1,
+    "note": "旧页面/旧代次条目仅回到旧样本，不参与当前矩阵覆盖与聚合"
+  },
+  "conclusion": "QUALIFIED-APPROVE",
+  "rule": "旧页面迟到的条目只能回到旧样本；不得改变当前构建矩阵的覆盖与聚合"
+}

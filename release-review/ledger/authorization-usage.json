@@ -1,0 +1,50 @@
+{
+  "authorizationId": "AUTH-YI-20261208-01",
+  "consumedAt": "2026-12-09T00:47:49.721Z",
+  "consumedBy": "乙",
+  "candidateId": "RELE-FOR-20261209-01",
+  "candidateReleaseId": 3,
+  "oneTimeConsumed": true,
+  "scopeChecks": [
+    {
+      "code": "AUTH_ONE_TIME",
+      "ok": true
+    },
+    {
+      "code": "AUTH_GRANTEE_YI",
+      "ok": true
+    },
+    {
+      "code": "AUTH_SCOPE_CANDIDATE",
+      "ok": true
+    },
+    {
+      "code": "AUTH_SCOPE_ENTRY",
+      "ok": true
+    },
+    {
+      "code": "AUTH_SCOPE_BUILD",
+      "ok": true
+    },
+    {
+      "code": "MATRIX_15_QUALIFIED",
+      "ok": true
+    },
+    {
+      "code": "COMPLETE_REPLAY_APPROVE",
+      "ok": true
+    },
+    {
+      "code": "MISSING_REPLAY_HOLDS",
+      "ok": true
+    }
+  ],
+  "completeReplayVerdict": {
+    "code": "QUALIFIED-APPROVE",
+    "releaseDecision": "APPROVE",
+    "label": "完整重放：矩阵完整、节点可溯、零偏移留档 → 候选入口具备签发依据",
+    "signerEligible": true,
+    "blocksIssuance": []
+  },
+  "appStatusAfter": "已发布"
+}

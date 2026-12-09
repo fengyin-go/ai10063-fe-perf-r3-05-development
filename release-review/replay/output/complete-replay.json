@@ -1,0 +1,98 @@
+{
+  "candidateId": "RELE-FOR-20261209-01",
+  "entry": "compare_report",
+  "replayedAt": "2026-12-09T00:47:23.931Z",
+  "mode": "complete",
+  "eventCount": 183,
+  "droppedEventCount": 0,
+  "segmentCount": 15,
+  "checks": [
+    {
+      "code": "MATRIX_15_ROUNDS",
+      "ok": true,
+      "detail": "DELAY-DATA-800:5/5合格；OPEN-REGISTRATION:5/5合格；REFRESH-AFTER-CLOSE:5/5合格"
+    },
+    {
+      "code": "OFFSET_ENTRIES_LINKED_TO_REAL_NODES",
+      "ok": true,
+      "detail": "linked=88 unlinked=0"
+    },
+    {
+      "code": "OFFSET_ENTRIES_TIMED",
+      "ok": true,
+      "detail": "timed=88/88"
+    },
+    {
+      "code": "ZERO_OFFSET_ARCHIVED",
+      "ok": true,
+      "detail": "零偏移轮次已随 run-result/zero-run 留档（OP2 五轮均为零）"
+    },
+    {
+      "code": "NO_SEGMENT_GAP",
+      "ok": true,
+      "detail": "无缺口段"
+    },
+    {
+      "code": "OLD_SAMPLE_ISOLATED",
+      "ok": true,
+      "detail": "legacy 事件 0 条已路由回旧样本 （无）"
+    },
+    {
+      "code": "DROP_SEGMENTS_APPLIED",
+      "ok": true,
+      "detail": "未丢弃段"
+    }
+  ],
+  "byScenario": {
+    "DELAY-DATA-800": {
+      "scenario": "DELAY-DATA-800",
+      "label": "数据延迟800毫秒入屏",
+      "requiredRounds": 5,
+      "collectedRounds": 5,
+      "qualifiedRounds": 5,
+      "zeroOffsetRounds": 0,
+      "offsetEntries": 70,
+      "maxOffsetRatio": 0.221875,
+      "meanOffsetRatio": 0.066917,
+      "coverageComplete": true
+    },
+    "OPEN-REGISTRATION": {
+      "scenario": "OPEN-REGISTRATION",
+      "label": "用户主动打开登记窗",
+      "requiredRounds": 5,
+      "collectedRounds": 5,
+      "qualifiedRounds": 5,
+      "zeroOffsetRounds": 5,
+      "offsetEntries": 0,
+      "maxOffsetRatio": 0,
+      "meanOffsetRatio": 0,
+      "coverageComplete": true
+    },
+    "REFRESH-AFTER-CLOSE": {
+      "scenario": "REFRESH-AFTER-CLOSE",
+      "label": "关窗后才收到列表刷新",
+      "requiredRounds": 5,
+      "collectedRounds": 5,
+      "qualifiedRounds": 5,
+      "zeroOffsetRounds": 0,
+      "offsetEntries": 18,
+      "maxOffsetRatio": 0.30875,
+      "meanOffsetRatio": 0.086146,
+      "coverageComplete": true
+    }
+  },
+  "legacySampleRouting": {
+    "segmentIds": [],
+    "recordedOffsets": [],
+    "offsetEventsRoutedBack": 0,
+    "note": "旧页面/旧代次条目仅回到旧样本，不参与当前矩阵覆盖与聚合"
+  },
+  "gaps": [],
+  "conclusion": {
+    "code": "QUALIFIED-APPROVE",
+    "releaseDecision": "APPROVE",
+    "label": "完整重放：矩阵完整、节点可溯、零偏移留档 → 候选入口具备签发依据",
+    "signerEligible": true,
+    "blocksIssuance": []
+  }
+}

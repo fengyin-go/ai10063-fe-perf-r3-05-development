@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-09T00:47:45.911Z",
+  "candidateId": "RELE-FOR-20261209-01",
+  "checkpoint": "候选发布页打开时点（乙签发前）",
+  "candidateAppStatus": "not-created",
+  "authorizationId": "AUTH-YI-20261208-01",
+  "authorizationValid": true,
+  "checks": [
+    {
+      "code": "AUTH_ONE_TIME",
+      "ok": true
+    },
+    {
+      "code": "AUTH_GRANTEE_YI",
+      "ok": true
+    },
+    {
+      "code": "AUTH_SCOPE_CANDIDATE",
+      "ok": true
+    },
+    {
+      "code": "AUTH_SCOPE_ENTRY",
+      "ok": true
+    },
+    {
+      "code": "AUTH_SCOPE_BUILD",
+      "ok": true
+    },
+    {
+      "code": "MATRIX_15_QUALIFIED",
+      "ok": true
+    },
+    {
+      "code": "COMPLETE_REPLAY_APPROVE",
+      "ok": true
+    },
+    {
+      "code": "MISSING_REPLAY_HOLDS",
+      "ok": true
+    }
+  ],
+  "eligibility": true,
+  "eligibleToIssueNow": true,
+  "remainingActionsAtCheckpoint": [
+    {
+      "actor": "乙",
+      "action": "凭 AUTH-YI-20261208-01 独立签发候选（点击确认发布）",
+      "status": "pending"
+    },
+    {
+      "actor": "甲",
+      "action": "补证 SUP-JIA-SEG-JIA-NAV-01：补采 SEG-JIA-NAV-01 漏段",
+      "status": "open"
+    }
+  ],
+  "decisionPath": "A-乙替代签发（甲原单转补证）"
+}
